@@ -28,15 +28,14 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <SidebarProvider>
-          <AppSidebar />
-          <SidebarTrigger />
-          <main className="ml-7 mt-3">
-            
+      >      
+          <main className="flex min-h-screen w-full ml-0 mt-0">
+            <SidebarProvider>
+              <AppSidebar /> 
+            <SidebarTrigger />
             {children}
+            </SidebarProvider>
           </main>
-        </SidebarProvider>
       </body>
     </html>
   );

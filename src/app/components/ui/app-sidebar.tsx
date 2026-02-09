@@ -14,7 +14,7 @@ import { Button } from "./button";
 
 const navItems = [
   { label: "Home", href: "/", color: true },
-  { label: "About", href: "/sobre" },
+  { label: "About", href: "/about" },
   { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
 ];
