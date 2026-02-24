@@ -1,0 +1,1 @@
+Thanks Freepik for the favicon

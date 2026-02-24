@@ -1,47 +1,68 @@
-import { Button } from "./components/ui/button";
+"use client";
 
-export default function Home() {
+import { useState, useEffect } from "react";
+import Home from "./pages/home/page";
+import About from "./pages/about/page";
+import Skills from "./skills/page";
+import Projects from "./projects/page";
+import { AppSidebar } from "./components/ui/app-sidebar"; // ajuste o caminho
+
+export default function Main() {
+  const [activeSection, setActiveSection] = useState("home");
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      { threshold: 0.6 } // 60% da seção visível → muda o ativo
+    );
+
+    const sections = document.querySelectorAll("section[id]");
+    sections.forEach((section) => observer.observe(section));
+
+    return () => observer.disconnect();
+  }, []);
+
+  const scrollTo = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
   return (
-    <section
-      className="
-        h-svh               
-        w-full
-        bg-[url('/teclas.png')]   
-        bg-cover
-        bg-center
-        bg-no-repeat
-        bg-fixed               
-        relative               
-        flex items-center justify-center
-        overflow-hidden        
-      "
-    >
-      {/* Overlay escuro (ajuda na legibilidade e evita fundo transparente) */}
-      <div className="absolute inset-0 bg-black/50" />
+    <div className="flex min-h-screen bg-background w-full">
+      {/* Sidebar fixa */}
+      <AppSidebar activeSection={activeSection} scrollTo={scrollTo} />
 
-      {/* Conteúdo centralizado */}
-      <div className="relative z-10 text-center space-y-8 px-6 max-w-3xl">
-        
-        <h3 className="text-2xl md:text-3xl font-semibold text-white drop-shadow-lg">
-          Welcome!
-        </h3>
-        
-        <h1 className="text-5xl md:text-7xl font-bold text-white drop-shadow-2xl">
-          Front-end Developer
-        </h1>
+      {/* Conteúdo com scroll */}
+      <main className="flex-1 overflow-y-auto">
+        <section id="home" className="min-h-screen">
+          <Home />
+        </section>
 
-        <Button 
-          size="lg" 
-          className="text-xl px-10 py-6 hover:bg-gray-200 rounded-full text-primary border-4 border-primary bg-transparent"
-        >
-          <a 
-            href="/Curriculo João.pdf" 
-            download="Curriculo João.pdf"
-          >
-            Download Resume
-          </a>
-        </Button>
-      </div>
-    </section>
+        <section id="about" className="min-h-screen">
+          <About />
+        </section>
+
+        <section id="skills" className="min-h-screen">
+          <Skills />
+        </section>
+
+        <section id="projects" className="min-h-screen">
+          <Projects />
+        </section>
+
+        {/* Opcional: seção de contato no final */}
+        <section id="contact" className="min-h-screen">
+          {/* seu conteúdo de contato */}
+        </section>
+      </main>
+    </div>
   );
 }
