@@ -55,19 +55,19 @@ export default function About() {
         {/* Estatísticas */}
         <div className="mt-20 md:mt-24 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
           <div className="text-center py-8 border-t border-border">
-            <div className="text-5xl md:text-4xl font-bold text-primary">Spoken Languages</div>
+            <div className="text-3xl md:text-3xl font-bold text-primary">Spoken Languages</div>
             <p className="mt-3 text-muted-foreground text-sm md:text-2xl">English and Portuguese(PT-BR)</p>
           </div>
           <div className="text-center py-8 border-t border-border">
-            <div className="text-5xl md:text-4xl font-bold text-primary">Nationality</div>
+            <div className="text-3xl md:text-3xl font-bold text-primary">Nationality</div>
             <p className="mt-3 text-muted-foreground text-sm md:text-2xl">Brazilian</p>
           </div>
           <div className="text-center py-8 border-t border-border">
-            <div className="text-5xl md:text-4xl font-bold text-primary">Gender</div>
+            <div className="text-3xl md:text-3xl font-bold text-primary">Gender</div>
             <p className="mt-3 text-muted-foreground text-sm md:text-2xl">Male</p>
           </div>
           <div className="text-center py-8 border-t border-border">
-            <div className="text-5xl md:text-4xl font-bold text-primary">Favorite Language</div>
+            <div className="text-3xl md:text-3xl font-bold text-primary">Favorite Language</div>
             <p className="mt-3 text-muted-foreground text-sm md:text-2xl">Angular</p>
           </div>
         </div>
