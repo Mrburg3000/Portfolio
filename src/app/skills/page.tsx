@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 export default function SkillsPage() {
   return (
-    <section className="min-h-screen bg-background text-foreground py-16 md:py-24 px-6 md:px-12 lg:px-24">
+    <section className="min-h-screen bg-secondary text-foreground py-16 md:py-24 px-6 md:px-12 lg:px-24">
       <div className="max-w-7xl mx-auto">
         {/* Título principal */}
         <div className="text-center mb-16 md:mb-20">
@@ -32,7 +32,7 @@ export default function SkillsPage() {
               name="HTML5" 
             />
             <SkillItem 
-              src="css-3.png" 
+              src="css3.png" 
               alt="CSS3" 
               name="CSS3" 
             />

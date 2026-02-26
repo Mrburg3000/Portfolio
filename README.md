@@ -1,4 +1,4 @@
-Thanks Freepik for the favicon, html icon and ts icon!
+Thanks Freepik for the favicon, Sass icon, html icon and ts icon!
 Thanks Pixel perfect for the css3, javascript icon and github icon!
 Thanks Kiranshastry for the react icon!
 Thanks to Icon8 for the NextJs icon, Tailwind icon, VScode icon and Bootstrap icon!
