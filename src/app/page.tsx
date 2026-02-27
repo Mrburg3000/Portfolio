@@ -6,6 +6,7 @@ import About from "./pages/about/page";
 import Skills from "./skills/page";
 import Projects from "./projects/page";
 import { AppSidebar } from "./components/ui/app-sidebar"; // ajuste o caminho
+import ContactPage from "./pages/contact/page";
 
 export default function Main() {
   const [activeSection, setActiveSection] = useState("home");
@@ -58,9 +59,8 @@ export default function Main() {
           <Projects />
         </section>
 
-        {/* Opcional: seção de contato no final */}
         <section id="contact" className="min-h-screen">
-          {/* seu conteúdo de contato */}
+          <ContactPage />
         </section>
       </main>
     </div>
