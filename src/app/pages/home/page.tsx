@@ -35,8 +35,8 @@ export default function Home() {
           className="text-xl px-10 py-6 hover:bg-gray-200 rounded-full text-primary border-4 border-primary bg-transparent"
         >
           <a 
-            href="/Curriculo João.pdf" 
-            download="Curriculo João.pdf"
+            href="/English CV João 2026.pdf" 
+            download="English CV João 2026.pdf"
           >
             Download Resume
           </a>
