@@ -31,17 +31,16 @@ export default function ProjectsPage() {
       link: "https://chaos-witch-ebook.vercel.app",
     },
     {
-      title: "Casa Verde - A Digital Store SPA",
+      title: "The Moments - A Blog",
       description:
-        "SPA made for a digital plant store. Created with React.",
+        "Crystal Moments is a collaborative blog where users can share and celebrate special moments.",
       techIcons: [
-        "next.js.png",
-        "physics.png",
+        "angular.png",
         "java-script.png",
         "css3.png",
       ],
       buttonText: "Visit Project",
-      link: "https://casa-verde-one-eta.vercel.app",
+      link: "https://moments-page.vercel.app",
     },
     {
       title: "Fiery Design - A SPA for a design Agency",
@@ -67,9 +66,9 @@ export default function ProjectsPage() {
       link: "https://tech-gargoyles.vercel.app",
     },
     {
-      title: "Nito Store - A SPA for a shoe store",
+      title: "CodeLeap Network - A Social Network",
       description:
-        "A modern and responsive single-page application (SPA) for an online shoe store. Built with React.",
+        "A simple social network built with Next.js, TypeScript, and plain CSS — no backend or database required. Everything persists via local storage.",
       techIcons: [
         "physics.png",
         "typescript.png",
@@ -77,7 +76,7 @@ export default function ProjectsPage() {
         "css3.png",
       ],
       buttonText: "Visit Project",
-      link: "https://nito-store.vercel.app",
+      link: "https://code-leap-network-pi.vercel.app",
     },
   ];
 
