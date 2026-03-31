@@ -31,16 +31,17 @@ export default function ProjectsPage() {
       link: "https://chaos-witch-ebook.vercel.app",
     },
     {
-      title: "The Moments - A Blog",
+      title: "Guide Souls - A Guide for a Video Game",
       description:
-        "Crystal Moments is a collaborative blog where users can share and celebrate special moments.",
+        "A comprehensive guide for the video game 'Dark Souls'.",
       techIcons: [
-        "angular.png",
+        "physics.png",
         "java-script.png",
         "css3.png",
+        "youtube.png",
       ],
       buttonText: "Visit Project",
-      link: "https://moments-page.vercel.app",
+      link: "https://dark-souls-wiki-drab.vercel.app",
     },
     {
       title: "Fiery Design - A SPA for a design Agency",
