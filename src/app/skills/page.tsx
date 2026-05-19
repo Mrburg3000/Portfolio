@@ -16,7 +16,7 @@ export default function SkillsPage() {
         {/* Descrição inicial */}
         <div className="text-center mb-20 max-w-4xl mx-auto">
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-            Front-end developer in training with 1 year of dedicated study and hands-on practice. During this time, I have built multiple personal and experimental projects using modern technologies, focusing on clean code, responsive design, performance and accessibility.Below are some of my main specialties, frameworks and languages that I have used most frequently throughout my front-end development journey.
+            Front-end developer in training with 2+ year of dedicated study and hands-on practice. During this time, I have built multiple personal and experimental projects using modern technologies, focusing on clean code, responsive design, performance and accessibility.Below are some of my main specialties, frameworks and languages that I have used most frequently throughout my front-end development journey.
           </p>
         </div>
 

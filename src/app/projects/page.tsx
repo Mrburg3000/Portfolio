@@ -5,6 +5,19 @@ import { Button } from "../components/ui/button";
 export default function ProjectsPage() {
   const projects = [
     {
+      title: "CodeLeap Network - A Social Network",
+      description:
+        "A simple social network built with Next.js, TypeScript, and plain CSS — no backend or database required. Everything persists via local storage.",
+      techIcons: [
+        "physics.png",
+        "typescript.png",
+        "html.png",
+        "css3.png",
+      ],
+      buttonText: "Visit Project",
+      link: "https://code-leap-network-pi.vercel.app",
+    },
+    {
       title: "Chronos Pomodoro - A Time Management App",
       description:
         "A modern and intuitive Pomodoro timer application designed to boost productivity and help users manage their time effectively. Built with React and Next.js.",
@@ -19,18 +32,6 @@ export default function ProjectsPage() {
       disabled: false,
     },
     {
-      title: "Chaos Witch E-book - A SPA for a Fictional E-book",
-      description:
-        "A single-page application (SPA) designed to showcase and promote the e-book 'Chaos Witch'.",
-      techIcons: [
-        "html.png",
-        "sass.png",
-        "bootstrap.png",
-      ],
-      buttonText: "Visit Project",
-      link: "https://chaos-witch-ebook.vercel.app",
-    },
-    {
       title: "Guide Souls - A Guide for a Video Game",
       description:
         "A comprehensive guide for the video game 'Dark Souls'.",
@@ -42,6 +43,18 @@ export default function ProjectsPage() {
       ],
       buttonText: "Visit Project",
       link: "https://dark-souls-wiki-drab.vercel.app",
+    },
+    {
+      title: "Chaos Witch E-book - A SPA for a Fictional E-book",
+      description:
+        "A single-page application (SPA) designed to showcase and promote the e-book 'Chaos Witch'.",
+      techIcons: [
+        "html.png",
+        "sass.png",
+        "bootstrap.png",
+      ],
+      buttonText: "Visit Project",
+      link: "https://chaos-witch-ebook.vercel.app",
     },
     {
       title: "Fiery Design - A SPA for a design Agency",
@@ -65,20 +78,7 @@ export default function ProjectsPage() {
       ],
       buttonText: "Visit Project",
       link: "https://tech-gargoyles.vercel.app",
-    },
-    {
-      title: "CodeLeap Network - A Social Network",
-      description:
-        "A simple social network built with Next.js, TypeScript, and plain CSS — no backend or database required. Everything persists via local storage.",
-      techIcons: [
-        "physics.png",
-        "typescript.png",
-        "html.png",
-        "css3.png",
-      ],
-      buttonText: "Visit Project",
-      link: "https://code-leap-network-pi.vercel.app",
-    },
+    }
   ];
 
   return (

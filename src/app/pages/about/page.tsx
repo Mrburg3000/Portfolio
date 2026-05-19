@@ -22,15 +22,15 @@ export default function About() {
             <h2 className="text-4xl md:text-5xl font-semibold leading-tight">
               I am <span className="text-primary">João Santos</span>,
               <br />
-              a web developer
+              a front-end developer based in Brazil.
             </h2>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              I am a junior front-end developer, residing in Brazil. I am passionate about games, sports, and programming. I started programming when I was very young, making some small games in Python and GML, but nothing extraordinary. When I grew up, I decided to enter the field of front-end programming.
+              My journey with programming started early — I built small games using Python and GML before discovering my passion for web development. Since then, I've dedicated myself to front-end development, working with React, Next.js, Angular, TypeScript, and CSS to build real, production-ready projects.
             </p>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              These days I work with Angular, React, JavaScript, and HTML/CSS. Although my GitHub page has projects using other languages, these four are my main ones.
+              I'm currently open to remote junior positions and freelance projects. I'm reliable, communicative, and committed to delivering clean, functional interfaces.
             </p>
 
           </div>
